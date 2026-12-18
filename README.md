@@ -10,6 +10,8 @@ Specifically, we update a shared meta-policy so that intrinsic-reward updates fr
 > [!NOTE]
 > **TL;DR:** We propose an algorithm that uses intrinsic rewards for exploration without changing the performance objective.
 
+![IRPO reaches the highest peak, intrinsic reward-augmented PG stops on its slope, and policy gradient converges to a lower peak.](assets/irpo-comparison.gif)
+
 ## Install
 
 Create a Python 3.12 Conda environment and install the requirements:
