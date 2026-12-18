@@ -1,0 +1,7 @@
+stable-baselines3==2.9.0
+minigrid==3.3.0
+gymnasium-robotics==1.4.2
+mujoco==3.3.7
+tensorboard>=2.14
+tqdm>=4.66
+matplotlib>=3.8
