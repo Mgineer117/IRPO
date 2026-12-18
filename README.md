@@ -10,7 +10,7 @@ Specifically, we update a shared meta-policy so that intrinsic-reward updates fr
 > [!NOTE]
 > **TL;DR:** We propose an algorithm that uses intrinsic rewards for exploration without changing the performance objective.
 
-We illustrate how IRPO and existing policy gradient (PG) methods differ in optimizing the same objective.
+We illustrate how IRPO and standard policy gradient (PG) methods differ.
 See how the **green diamonds** (evaluation policies) move across the landscape.
 
 ![IRPO reaches the highest peak, intrinsic reward-augmented PG stops on its slope, and policy gradient converges to a lower peak.](assets/irpo-comparison.gif)
