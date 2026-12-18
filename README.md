@@ -1,11 +1,14 @@
 # Solving Sparse-Reward Environments using Meta-Gradients
 
+**ICLR 2027** · [arXiv](https://arxiv.org/abs/2601.21391) · [OpenReview](https://openreview.net/forum?id=NZf75JAUME)
+
 Prior methods have developed intrinsic rewards to guide exploration, but these rewards change the performance objective.
 This change can be significant when intrinsic rewards overpower the environment's sparse success signals.
 We tackle this issue by proposing intrinsic reward policy optimization (IRPO), which uses intrinsic rewards for exploration while preserving the performance objective.
 Specifically, we update a shared meta-policy so that intrinsic-reward updates from the meta-policy lead toward the optimum of the original performance objective.
 
-TL;DR: We propose an algorithm that uses intrinsic rewards for exploration without changing the performance objective.
+> [!NOTE]
+> **TL;DR:** We propose an algorithm that uses intrinsic rewards for exploration without changing the performance objective.
 
 ## Install
 
